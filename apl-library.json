@@ -1,20 +1,20 @@
 {
-  "name": "lanzakit_tester",
-  "package": "lanzakit-tester",
-  "version": "1.0.0",
-  "title": "مكتبة lanzakit_tester — مكتبة lanzakit_tester للغة APL للغة APL",
-  "description": "مكتبة lanzakit_tester للغة APL. كلمات عربية للغة APL تلف حزمة lanzakit_tester.",
-  "entry": "lanzakit_tester_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lanzakit-tester"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lanzakit_tester"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lanzakit_tester"
+ "name": "lanzakit_tester",
+ "package": "lanzakit-tester",
+ "version": "1.0.0",
+ "title": "مكتبة lanzakit_tester للغة APL",
+ "description": "مكتبة lanzakit_tester للغة APL. كلمات عربية للغة APL تلف حزمة lanzakit_tester.",
+ "entry": "lanzakit_tester_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lanzakit-tester"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lanzakit_tester"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lanzakit_tester"
 }
